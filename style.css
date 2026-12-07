@@ -1,0 +1,601 @@
+/*
+=========================================================
+VASTRA BRAND COLOUR PALETTE & DESIGN TOKENS
+- Primary Gold:          #C59B27
+- Deep Gold Hover:       #A67F1A
+- Champagne Beige:       #F7F1E3
+- Warm Cream Surface:    #EFE5CE
+- Secondary Olive Green: #4A5D23
+- Secondary Burgundy:    #722F37
+- Dark Charcoal Text:    #1E1E1E
+- Muted Body Text:       #4A463F
+- Card Surface White:    #FFFFFF
+=========================================================
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #1E1E1E;
+    background-color: #F7F1E3;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: #722F37;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #A67F1A;
+}
+
+/* Typography Hierarchy (Module 2.5: Title 40-46px, Subheading 24px, Body 16px) */
+h1, h2, h3 {
+    font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    color: #1E1E1E;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 16px;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 16px;
+    color: #4A463F;
+    margin-bottom: 14px;
+    max-width: 60ch;
+}
+
+.script-accent {
+    font-family: 'Great Vibes', Georgia, cursive;
+    font-size: 28px;
+    color: #722F37;
+    margin-bottom: 6px;
+}
+
+/* Layout Container */
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Sticky Header & Flexbox Navbar (Modules 4.14 & 5.2.1) */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #FFFFFF;
+    border-bottom: 2px solid #C59B27;
+}
+
+.nav-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 12px 0;
+}
+
+.brand-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #1E1E1E;
+}
+
+.brand-logo {
+    width: 48px;
+    height: 48px;
+    border: 1px solid #C59B27;
+}
+
+.brand-name {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #1E1E1E;
+}
+
+.menu-toggle {
+    display: inline-block;
+    background-color: #C59B27;
+    color: #1E1E1E;
+    border: none;
+    padding: 8px 16px;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.navbar {
+    display: none;
+    width: 100%;
+    padding-top: 12px;
+}
+
+.navbar.open {
+    display: block;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nav-link {
+    display: block;
+    padding: 8px 14px;
+    color: #1E1E1E;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.nav-link:hover {
+    background-color: #F7F1E3;
+    color: #722F37;
+}
+
+.nav-link.active {
+    background-color: #C59B27;
+    color: #1E1E1E;
+}
+
+/* Buttons & Call To Action (Module 2.6) */
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    border: 2px solid transparent;
+    text-align: center;
+}
+
+.btn-small {
+    padding: 8px 14px;
+    font-size: 14px;
+}
+
+.btn-primary {
+    background-color: #C59B27;
+    color: #1E1E1E;
+    border-color: #C59B27;
+}
+
+.btn-primary:hover {
+    background-color: #A67F1A;
+    border-color: #A67F1A;
+    color: #FFFFFF;
+}
+
+.btn-secondary {
+    background-color: #FFFFFF;
+    color: #722F37;
+    border-color: #722F37;
+}
+
+.btn-secondary:hover {
+    background-color: #722F37;
+    color: #FFFFFF;
+}
+
+.btn-burgundy {
+    background-color: #722F37;
+    color: #FFFFFF;
+    border-color: #722F37;
+}
+
+.btn-burgundy:hover {
+    background-color: #4A5D23;
+    border-color: #4A5D23;
+    color: #FFFFFF;
+}
+
+.btn-olive {
+    background-color: #4A5D23;
+    color: #FFFFFF;
+    border-color: #4A5D23;
+}
+
+.btn-olive:hover {
+    background-color: #1E1E1E;
+    border-color: #1E1E1E;
+    color: #FFFFFF;
+}
+
+/* Hero & Page Banners */
+.hero {
+    padding: 48px 0;
+    background-color: #F7F1E3;
+    border-bottom: 1px solid #C59B27;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    align-items: center;
+}
+
+.hero-subtitle {
+    font-size: 17px;
+    margin-bottom: 24px;
+}
+
+.cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero-img, .rounded-img {
+    width: 100%;
+    border: 3px solid #C59B27;
+}
+
+.page-banner {
+    background-color: #EFE5CE;
+    padding: 40px 0;
+    border-bottom: 2px solid #C59B27;
+}
+
+/* Section Spacing & Backgrounds */
+.section-block {
+    padding: 52px 0;
+}
+
+.bg-cream {
+    background-color: #EFE5CE;
+}
+
+.section-header {
+    margin-bottom: 32px;
+}
+
+/* CSS Grid Layouts (Module 5.2.2) */
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.split-layout, .two-col-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    align-items: start;
+}
+
+/* Cards */
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #C59B27;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    border-color: #722F37;
+}
+
+.card-img {
+    width: 100%;
+    height: 230px;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.price-note {
+    font-weight: 600;
+    color: #722F37;
+    background-color: #F7F1E3;
+    padding: 6px 10px;
+    border-left: 3px solid #C59B27;
+}
+
+/* Category Tags */
+.tag {
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.tag-gold {
+    background-color: #C59B27;
+    color: #1E1E1E;
+}
+
+.tag-olive {
+    background-color: #4A5D23;
+    color: #FFFFFF;
+}
+
+.tag-burgundy {
+    background-color: #722F37;
+    color: #FFFFFF;
+}
+
+/* Filter Bar on Collections Page */
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.filter-btn {
+    padding: 10px 16px;
+    background-color: #FFFFFF;
+    color: #1E1E1E;
+    border: 1px solid #C59B27;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.filter-btn:hover {
+    background-color: #EFE5CE;
+}
+
+.filter-btn.active {
+    background-color: #722F37;
+    color: #FFFFFF;
+    border-color: #722F37;
+}
+
+.hidden-item {
+    display: none;
+}
+
+/* Review Cards */
+.review-card {
+    background-color: #FFFFFF;
+    border: 1px solid #C59B27;
+    border-top: 4px solid #722F37;
+    padding: 20px;
+}
+
+.review-text {
+    font-style: italic;
+    color: #1E1E1E;
+}
+
+.reviewer-name {
+    font-weight: 700;
+    color: #4A5D23;
+    margin-bottom: 0;
+}
+
+/* Opening Hours Table (Module 3.17 & 4.7) */
+.hours-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    margin-top: 16px;
+}
+
+.hours-table th, .hours-table td {
+    border: 1px solid #C59B27;
+    padding: 12px;
+    text-align: left;
+}
+
+.hours-table thead th {
+    background-color: #722F37;
+    color: #FFFFFF;
+}
+
+.hours-table tfoot td {
+    background-color: #F7F1E3;
+    font-weight: 600;
+}
+
+/* Contact Form */
+.contact-form {
+    background-color: #FFFFFF;
+    border: 1px solid #C59B27;
+    padding: 24px;
+    margin-top: 16px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label, .field-heading {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #1E1E1E;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="number"] {
+    width: 94%;
+    padding: 10px;
+    border: 1px solid #C59B27;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 15px;
+    background-color: #F7F1E3;
+}
+
+.form-group .inline-option {
+    font-weight: 400;
+    margin-bottom: 6px;
+}
+
+.form-feedback {
+    margin-top: 12px;
+    font-weight: 600;
+    color: #4A5D23;
+}
+
+.form-feedback.error {
+    color: #722F37;
+}
+
+/* CTA Banner */
+.cta-banner {
+    background-color: #722F37;
+    padding: 40px 0;
+}
+
+.cta-banner h2 {
+    color: #FFFFFF;
+}
+
+.cta-banner p {
+    color: #F7F1E3;
+}
+
+.cta-banner-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #1E1E1E;
+    color: #F7F1E3;
+    padding-top: 44px;
+}
+
+.site-footer h3 {
+    color: #C59B27;
+    font-size: 20px;
+}
+
+.site-footer p, .site-footer li {
+    color: #F7F1E3;
+    font-size: 14px;
+}
+
+.site-footer a {
+    color: #C59B27;
+}
+
+.site-footer a:hover {
+    color: #FFFFFF;
+}
+
+.footer-logo {
+    width: 64px;
+    height: 64px;
+    border: 1px solid #C59B27;
+    margin-bottom: 12px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding-bottom: 32px;
+}
+
+.footer-list {
+    list-style: none;
+}
+
+.footer-list li {
+    margin-bottom: 8px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #4A463F;
+    padding: 16px 0;
+    text-align: center;
+}
+
+.footer-bottom p {
+    margin: 0 auto;
+    font-size: 13px;
+}
+
+/* Mobile-First Responsive Breakpoints (Module 5.3: min-width) */
+@media (min-width: 768px) {
+    .menu-toggle {
+        display: none;
+    }
+
+    .navbar {
+        display: block;
+        width: auto;
+        padding-top: 0;
+    }
+
+    .nav-list {
+        flex-direction: row;
+        gap: 8px;
+    }
+
+    .hero-grid, .split-layout, .two-col-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .two-col {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .three-col {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cta-banner-inner {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+
+@media (min-width: 1024px) {
+    .three-col {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
